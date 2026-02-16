@@ -1,0 +1,40 @@
+body, html {
+  height: 100%;
+}
+.bg {
+  /* The image used */
+  background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXm54K-3PM8eIcCeTlmxijhGhfJd4UihCwF5OM6lC9RWIJB2QXsiUbkRK4p_pYOHD5JaHgxOVrDMjJdaIUHPrA8O3MJhA2sly5jO2YN8AXk9OvfNZURtC-VPcvS1Ue9PT5lWMwaYXjrNkRRCdsSfwhneQLXgmcpHyFtXnx53D7bMNDZLXZEH4dng6WpOg/s4000/20210307_160655.jpg');
+  filter: blur(1px);
+  -webkit-filter: blur(1px);
+  /* Full height */
+  height: 100%;
+
+  /* Center and scale the image nicely */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.bg-others {
+  background-color: rgb(0,0,0); 
+  background-color: rgba(0,0,0, 0.4); 
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  text-align: center;
+  border: 3px solid #f1f1f1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  width: 80%;
+  padding: 20px;
+  transform: translate(-50%, -50%);
+}
+.hr1{
+   color: white; 
+}
+#map-canvas{
+    width:720px;
+    height:400px;
+  border: 6px solid #056af7;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
